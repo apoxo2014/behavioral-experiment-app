@@ -1,0 +1,26 @@
+# Database
+experiment.db
+
+# Node modules
+frontend/node_modules/
+
+# Lock files
+frontend/pnpm-lock.yaml
+frontend/package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
